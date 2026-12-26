@@ -51,7 +51,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ShopProvider>
       <DemoAccountProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route element={<Layout />}>
               <Route index element={<HomePage />} />

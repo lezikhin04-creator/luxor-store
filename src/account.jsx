@@ -191,7 +191,7 @@ export function AccountOrdersPage() {
 export function AccountBonusesPage() {
   const { bonusesRemaining } = useShop();
   const [copyNotice, setCopyNotice] = useState('');
-  const referral = new URL('/?ref=luxor-demo', window.location.origin).href;
+  const referral = new URL(import.meta.env.BASE_URL + '?ref=luxor-demo', window.location.origin).href;
 
   async function copyLink() {
     try {

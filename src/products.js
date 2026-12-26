@@ -19,7 +19,7 @@ const colors = {
   gray: { name: 'Серый', value: '#85888d' },
 };
 
-const mediaPath = (image) => `/media/catalog/${image}.jpg`;
+const mediaPath = (image) => `${import.meta.env.BASE_URL}media/catalog/${image}.jpg`;
 
 function product(slug, name, brand, category, type, subcategory, price, image, color, options = {}) {
   const sizes = type === 'shoes' ? shoeSizes[category] : type === 'clothing'

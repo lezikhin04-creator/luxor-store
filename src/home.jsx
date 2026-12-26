@@ -4,9 +4,9 @@ import { ChevronLeft, ChevronRight, Send } from 'lucide-react';
 import { categories, catalogUrl } from './store.js';
 
 const slides = [
-  { image: '/media/hero.jpg', alt: 'Платья и другая одежда на вешалках' },
-  { image: '/media/hero-rack.jpg', alt: 'Одежда в торговом зале' },
-  { image: '/media/hero-store.jpg', alt: 'Интерьер магазина одежды' },
+  { image: import.meta.env.BASE_URL + 'media/hero.jpg', alt: 'Платья и другая одежда на вешалках' },
+  { image: import.meta.env.BASE_URL + 'media/hero-rack.jpg', alt: 'Одежда в торговом зале' },
+  { image: import.meta.env.BASE_URL + 'media/hero-store.jpg', alt: 'Интерьер магазина одежды' },
 ];
 
 const brands = ['adidas', 'befree', 'PUMA', 'ТВОЁ', 'Nike', 'GUESS'];
@@ -120,7 +120,7 @@ export function HomePage() {
           </div>
         </section>
         <section className="telegram">
-          <img className="telegram__image" src="/media/telegram.jpg" alt="" loading="lazy" />
+          <img className="telegram__image" src={import.meta.env.BASE_URL + 'media/telegram.jpg'} alt="" loading="lazy" />
           <div className="telegram__content">
             <h2 className="telegram__title">Наш Telegram-бот поможет вам оформить заказ</h2>
             <Link className="button button_telegram" to="/contacts"><Send size={15} aria-hidden="true" /> Как связаться</Link>
