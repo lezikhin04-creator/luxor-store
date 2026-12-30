@@ -2,7 +2,9 @@
 
 A responsive fashion storefront with a catalogue, size selection, cart, and demo checkout.
 
-[Live demo](https://lezikhin04-creator.github.io/luxor-store/)
+[**Live demo**](https://lezikhin04-creator.github.io/luxor-store/) · [Portfolio](https://lezikhin04-creator.github.io/ai-portfolio/)
+
+[![Luxor Store](docs/preview.jpg)](https://lezikhin04-creator.github.io/luxor-store/)
 
 ## Features
 
